@@ -1,13 +1,11 @@
 # Les 12 questions sur ma marque : Nova GT
 
-> Ordre : **identité → stratégie → communication**. Avant de lancer des réels ou un site, réponds à ces 12 questions.
-> Sans réponses, ton prestataire doit deviner à ta place, et c'est toi qui paies.
->
-> Source : post Instagram de @aty_pique. Références citées : Rosser Reeves, *Reality in Advertising* (1961) ; Simon Sinek, TED 2009.
+> Ordre : **identité → stratégie → communication**.
+> Source des questions : post Instagram de @aty_pique (Rosser Reeves, *Reality in Advertising*, 1961 ; Simon Sinek, TED 2009).
 
-**Entreprise :** Nova GT, courtage automobile entre particuliers (véhicules haut de gamme), basé en Suisse
-**Statut :** première version rédigée à partir des réponses de Mike. Tout ce qui est marqué *(proposition)* est à valider ou à corriger.
-**Dernière mise à jour :** 2026-12-26 (v3, communication ajoutée)
+**Entreprise :** Nova GT, courtier automobile privé à Genève · novagt.ch
+**Statut :** version 4, corrigée d'après le HQ et les réponses de Mike. Seules les lignes marquées *(proposition)* restent à valider.
+**Dernière mise à jour :** 2026-12-26
 
 ---
 
@@ -15,141 +13,111 @@
 
 ### 1. Nom
 **Nova GT**
-- *Nova* : nouveau départ, une étoile qui s'allume. *GT* : Grand Tourisme, l'univers des belles voitures.
-- *(À préciser : l'origine réelle du nom, si elle est différente.)*
+- *(proposition)* *Nova* : une étoile qui s'allume. *GT* : Grand Tourisme.
 
 ### 2. Slogan
-**« Votre véhicule d'exception, entre de bonnes mains. »** ✅ validé
+**« Où l'Exception trouve ses Propriétaires »** (celui du site, validé par Mike)
 
 ### 3. Histoire
-Nova GT est née d'un constat : vendre ou échanger un véhicule entre particuliers est souvent long, risqué et stressant (arnaques, négociations difficiles, démarches administratives, visites de personnes peu sérieuses). Encore plus quand il s'agit d'une voiture de valeur. Mike a lancé Nova GT pour accompagner les particuliers dans la vente et l'échange de leurs véhicules, avec le sérieux d'un professionnel.
-**L'anecdote** *(proposition à adapter : à remplacer ou corriger avec un vrai souvenir avant de la publier)* :
+Mike développe Nova GT à Genève depuis mi-2026, pour aider les gens à vendre, acheter ou échanger leur véhicule avec quelqu'un qui s'y connaît et qui en prend soin. Une vente est déjà faite : une Fiat 500, conclue en dehors du site.
 
-> Un jour, j'ai vu un homme vendre la voiture qu'il avait entretenue avec soin pendant des années. Il avait gardé chaque facture et la lavait à la main tous les dimanches. Pour lui, ce n'était pas qu'un objet : c'était une partie de sa vie. Pourtant, au moment de la vendre, il n'a rencontré que des curieux, des marchandeurs et des offres ridicules. Personne ne s'intéressait à l'histoire de cette voiture, ni à l'homme qui en avait pris soin.
->
-> Ce jour-là, j'ai compris qu'il manquait quelqu'un entre le vendeur et l'acheteur : une personne qui connaît les voitures, qui respecte ce qu'elles représentent et qui prend soin à la fois du véhicule et de son propriétaire.
->
-> C'est pour ça que j'ai créé Nova GT. Chaque voiture que l'on me confie, je la traite comme si c'était la mienne. Et chaque client, je l'accompagne comme je l'aurais voulu pour cet homme : avec sérieux, discrétion et respect. Pour que son véhicule d'exception reste entre de bonnes mains.
-
-**Ce qui définit le fondateur :** passionné et connaisseur de l'automobile, attentif à chaque client, il veut que chaque propriétaire ait quelqu'un qui prenne soin de son véhicule comme du sien.
+*(proposition)* L'angle à raconter : tout n'a pas commencé avec une supercar, mais avec une Fiat 500, traitée avec le même soin.
 
 ### 4. Mission
-Aider les particuliers en Suisse à vendre, acheter et échanger leurs véhicules haut de gamme simplement et en toute sécurité. Nova GT prend soin du véhicule comme de son propriétaire : mise en relation, négociation et démarches, en protégeant l'intégrité et la sécurité de chaque client.
+Vendre, trouver et négocier des véhicules pour le compte de leurs propriétaires et des acheteurs. Nova GT est un courtier, pas un garage : pas de stock propre, pas de reprise.
 
 ### 5. Vision
-Partir de la Suisse pour devenir dans les 5 ans une entreprise de courtage automobile reconnue dans le monde : la référence de confiance pour vendre ou acheter un véhicule d'exception entre particuliers.
+Être dans 5 ans une entreprise de courtage automobile reconnue dans le monde.
 
 ### 6. Valeurs
-- **Satisfaction client** : chaque transaction doit laisser le client pleinement satisfait.
-- **Soin** : prendre soin de chaque véhicule comme si c'était le nôtre, et de chaque client comme d'un proche.
-- **Professionnalisme** : la rigueur d'un pro, même entre particuliers.
-- **Sécurité** : protéger les clients contre les arnaques et les risques de la transaction.
-- **Intégrité** : honnêteté, transparence et discrétion.
-- **Excellence** : un service à la hauteur des véhicules qu'on accompagne.
+- **Soin** du véhicule et de son propriétaire
+- **Satisfaction** du client
+- **Professionnalisme**
+- **Intégrité** : montrer les défauts connus, ne jamais promettre un prix ou un délai non confirmé
+- **Sécurité et discrétion** : rien n'est publié sans l'accord du propriétaire
 
 ## B. Stratégie
 
 ### 7. Promesse (USP)
-*(proposition)* **Vendre ou acheter un véhicule haut de gamme entre particuliers, avec la sécurité et le sérieux d'un professionnel, sans les risques ni les tracas.**
+*(proposition)* **Un courtier qui s'occupe de votre véhicule comme du sien, et qui n'est payé que si la vente se fait.**
 
 ### 8. Bénéfices pour le client
-- **Sécurité** : acheteurs et vendeurs vérifiés, paiement sécurisé, pas d'arnaque.
-- **Gain de temps** : plus d'annonces à gérer, d'appels inutiles ni de visites sans suite.
-- **Meilleur prix** : une estimation juste et une négociation menée par un pro.
-- **Sérénité** : démarches administratives et paperasse prises en charge.
-- **Discrétion** : la confidentialité attendue sur ce type de véhicule.
-- **Un interlocuteur passionné** : un connaisseur de l'automobile qui prend soin du véhicule comme du sien.
-- *(Services concrets à définir plus tard : estimation, photos, annonces, vérification des acheteurs, papiers…)*
+**Vendeur**
+- Une évaluation avec trois stratégies de prix : rapide, prix du marché, premium
+- Des photos refaites en studio, plaques floutées
+- Nova GT gère les contacts et la négociation
+- Rien à payer si le véhicule ne se vend pas
 
-### 9. Contre-positionnement
-Pas de concurrent direct identifié pour l'instant. Nova GT peut tout de même se positionner **contre les alternatives** que le client utilise aujourd'hui *(propositions)* :
-- **Contre les sites d'annonces entre particuliers** (AutoScout24, anibis.ch…) : pas d'arnaques, pas de curieux, pas de négociations épuisantes.
-- **Contre la reprise en concession** : Nova GT obtient un meilleur prix que la reprise d'un garage.
-- **Contre les mandataires généralistes** : Nova GT est spécialisé dans le haut de gamme, avec un service sur mesure plutôt qu'un traitement à la chaîne.
-- **Contre l'intermédiaire froid et pressé** : chez Nova GT, le véhicule n'est pas un numéro de dossier, on en prend soin.
+**Acheteur**
+- 2 à 3 véhicules présentés au maximum, avec leur historique
+- Une recherche sur mesure si le véhicule n'est pas au catalogue
+- La négociation avec le vendeur est comprise
+- Un transport possible, sur devis
 
-### 10. Golden Circle
-- **Why (pourquoi)** : parce qu'un véhicule d'exception mérite d'être entre de bonnes mains, et que le vendre ou l'acheter devrait être un plaisir, pas une source de stress ni de risques.
-- **How (comment)** : avec un accompagnement professionnel, sécurisé et personnalisé, qui protège l'intégrité du client à chaque étape.
-- **What (quoi)** : du courtage automobile pour la vente, l'achat et l'échange de véhicules haut de gamme entre particuliers.
+### 9. Contre-positionnement *(proposition)*
+- **Face aux portails d'annonces** : un courtier qui trie les contacts et négocie, au lieu de laisser le vendeur seul.
+- **Face à la reprise en garage** : Nova GT ne rachète pas la voiture, il la vend pour son propriétaire.
+- **Face aux courtiers réservés au luxe** : aucune marque ni aucun modèle n'est refusé par principe.
+
+### 10. Golden Circle *(proposition)*
+- **Why** : chaque véhicule compte pour celui à qui il appartient.
+- **How** : un interlocuteur unique, sur rendez-vous, qui montre les défauts et n'avance rien sans accord.
+- **What** : du courtage automobile, pour la vente, l'achat et la recherche sur mesure.
 
 ### 11. Marché cible
-- **En priorité, B2C** : les particuliers qui veulent vendre, acheter ou échanger un véhicule haut de gamme ou de luxe.
-- **En second, B2B si besoin** : entreprises, flottes de véhicules de direction, professions libérales.
-- **Zone :** la Suisse au départ, puis l'international selon la vision.
+Le site a deux parties :
 
-**Modèle de revenus :** commission sur les transactions (taux à définir). Le client ne paie que si la vente ou l'achat aboutit.
+| | Partie publique | Collection privée |
+|---|---|---|
+| **Véhicules** | Tous types, de la voiture de tous les jours au haut de gamme | Véhicules d'exception |
+| **Accès** | Ouvert à tous | Sur invitation |
+| **Esprit** | Un catalogue, comme un portail d'annonces | Un club discret, sur rendez-vous |
+| **Commission** | 4,5 % du prix de vente, minimum 990 CHF | 5 à 7 % (plus de 150 000 CHF ou véhicule rare) |
 
-### 12. Persona *(proposition, à ajuster selon tes vrais clients)*
-- **Prénom fictif :** Laurent, 45 ans, vit en Suisse romande
-- **Profil :** cadre dirigeant ou chef d'entreprise, revenus élevés, propriétaire d'une Porsche, d'une Mercedes AMG ou d'une BMW M.
-- **Problèmes / douleurs :** pas le temps de gérer une vente, peur des arnaques et des faux acheteurs, ne veut pas brader sa voiture à une concession, refuse de recevoir des inconnus chez lui.
-- **Objectifs :** vendre au juste prix, rapidement et sans risque, ou trouver son prochain véhicule de confiance.
-- **Canaux :** Instagram, YouTube auto, bouche-à-oreille, clubs automobiles, LinkedIn.
-- **Objections :** « Pourquoi payer un intermédiaire ? » (réponse : commission seulement si ça aboutit, et un meilleur prix qu'en reprise), « Est-ce que je peux faire confiance à une jeune entreprise ? » (réponse : le soin, la discrétion et la connaissance automobile du fondateur).
+- **Priorité d'image :** attirer la clientèle luxe.
+- **Clients :** les particuliers d'abord, les entreprises ensuite.
+- **Zone :** Genève et la Suisse, puis l'international. Toutes les langues du site sont conservées.
+
+### 12. Personas *(proposition)*
+- **Marc, 38 ans, Genève** : vend sa voiture de tous les jours. Il n'a pas le temps de répondre aux annonces et craint les faux acheteurs. Il demande : « Combien ça me coûte ? » Réponse : 4,5 %, minimum 990 CHF, seulement si c'est vendu.
+- **Laurent, 52 ans, chef d'entreprise** : vend ou cherche un véhicule d'exception. Il veut de la discrétion et un seul interlocuteur. Il demande : « Qui verra ma voiture ? » Réponse : personne sans votre accord.
 
 ---
 
-## C. Communication (à faire seulement après A et B)
+## C. Communication
 
 ### Ligne éditoriale
-- **Ton** : professionnel, chaleureux, discret. Jamais « vendeur de voitures pressé ». On parle de soin, de confiance et de passion.
-- **Fil rouge** : le slogan « Votre véhicule d'exception, entre de bonnes mains. » à la fin de chaque vidéo.
-- **Langue** : français pour commencer (Suisse romande), avec des sous-titres. Allemand et anglais plus tard.
-- **Visuel** : couleurs sobres (noir, blanc, une touche dorée ou bleu nuit), plans propres et lents, mains qui prennent soin de la voiture.
+- **Ton** : courtier, sobre, précis. On décrit ce qu'on fait, sans superlatifs.
+- **Couleurs** : noir et or.
+- **Signature** : « Où l'Exception trouve ses Propriétaires ».
+- **À ne pas écrire tant que ce n'est pas tranché** : « 100 % vérifiés & certifiés » et « 24/7 ».
 
-### Réseaux sociaux
-- **Instagram** (prioritaire) : réels et stories, là où se trouve le persona.
-- **LinkedIn** : crédibilité auprès des cadres et des chefs d'entreprise (B2B).
-- **TikTok** (optionnel) : portée et visibilité auprès des passionnés.
-- **Rythme de départ** : 3 réels par semaine, des stories tous les jours.
+### Canaux *(recommandation de l'étude du HQ, à valider)*
+- Premier mois : Instagram, fiche Google et WhatsApp, rien d'autre.
+- Rythme : 3 publications par semaine, puis 5 quand trois véhicules sont en vente.
 
-### 4 piliers de contenu et idées de réels
+### Idées de réels
+- **Le soin** : la préparation d'une voiture, les photos studio avant / après.
+- **La sécurité** : reconnaître un faux acheteur, préparer ses papiers avant de vendre.
+- **L'expertise** : ce qu'on regarde en premier sur une occasion, ce qui fait baisser un prix.
+- **L'histoire** : la vente de la Fiat 500.
 
-**1. Le soin (la marque)**
-- « Comment je prépare une voiture avant de la présenter » : détails, nettoyage, papiers.
-- « Ce que je vérifie en premier sur une voiture de luxe d'occasion. »
-- L'histoire de Nova GT, racontée face caméra (l'anecdote, version vraie).
+### Tunnel de vente *(proposition)*
 
-**2. La sécurité (la peur du client)**
-- « Les 5 arnaques les plus courantes quand on vend sa voiture en Suisse. »
-- « Faux acheteur : les signes qui doivent t'alerter. »
-- « Pourquoi ne jamais recevoir un inconnu chez soi pour une vente. »
+**Vendeur**
+1. Il découvre Nova GT (Instagram, Google, bouche-à-oreille).
+2. Il remplit « Ajouter mon véhicule » ou écrit sur WhatsApp.
+3. Mike rappelle et propose une évaluation à trois prix.
+4. Mandat de vente signé.
+5. Photos studio, puis mise en ligne (publique ou privée).
+6. Visites sur rendez-vous, négociation.
+7. Contrat de vente, remise du véhicule, commission.
+8. Demande d'avis et de recommandation.
 
-**3. L'expertise (la crédibilité)**
-- « Combien vaut vraiment ta Porsche ou ta Mercedes AMG en 2027 ? »
-- « Reprise en concession vs vente entre particuliers : la vraie différence de prix. »
-- « Les 3 erreurs qui font perdre des milliers de francs à la vente. »
-
-**4. Les coulisses et la preuve (plus tard)**
-- Une vente accompagnée de A à Z, avec l'accord du client.
-- Témoignages clients.
-- Une remise de clés (le moment émotion).
-
-### Site web (structure, une seule page au départ)
-1. **Accroche** : « Votre véhicule d'exception, entre de bonnes mains. » + bouton « Faire estimer mon véhicule ».
-2. **Le problème** : vendre une voiture de valeur entre particuliers, c'est risqué et épuisant.
-3. **La solution Nova GT** : la promesse et les bénéfices (sécurité, meilleur prix, gain de temps, discrétion).
-4. **Comment ça marche** : 3 ou 4 étapes simples (contact → estimation → mise en relation → vente sécurisée).
-5. **Pourquoi Nova GT** : le soin, la passion, l'histoire du fondateur avec sa photo.
-6. **Tarif** : commission, payée seulement si la vente aboutit.
-7. **FAQ** : les objections (« pourquoi un intermédiaire ? », « jeune entreprise ? »).
-8. **Contact** : formulaire (marque, modèle, année, kilométrage), WhatsApp, téléphone.
-
-**À prévoir** : nom de domaine (novagt.ch si disponible), mentions légales et politique de confidentialité conformes au droit suisse (nLPD).
-
-### Ordre de lancement
-1. Réserver le nom de domaine et le compte Instagram @novagt.
-2. Logo et charte graphique simples.
-3. Site d'une page avec formulaire d'estimation.
-4. Publier les 9 premiers réels (une grille Instagram complète) avant de démarcher.
-
----
-
-## Points à compléter par Mike
-1. ~~Slogan~~ ✅
-2. ~~Zone géographique~~ ✅ Suisse
-3. Détailler les services concrets (estimation, annonces, vérifications, paiement, papiers…) : plus tard.
-4. Fixer le taux de commission.
-5. Adapter l'anecdote avec un vrai souvenir avant de la publier.
-6. Préciser la région suisse de départ (Suisse romande ? alémanique ?) et les langues proposées (FR / DE / IT / EN).
+**Acheteur**
+1. Il voit un véhicule et écrit sur WhatsApp.
+2. Mike note son budget, ses critères et son délai.
+3. 2 à 3 véhicules proposés, ou recherche sur mesure.
+4. Visite sur rendez-vous, négociation.
+5. Contrat de vente, remise du véhicule.
+6. Relance quand un nouveau véhicule correspond, sauf s'il a écrit STOP.
