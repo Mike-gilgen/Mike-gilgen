@@ -7,7 +7,7 @@
 
 **Entreprise :** Nova GT, courtage automobile entre particuliers (véhicules haut de gamme), basé en Suisse
 **Statut :** première version rédigée à partir des réponses de Mike. Tout ce qui est marqué *(proposition)* est à valider ou à corriger.
-**Dernière mise à jour :** 2026-12-26 (v2)
+**Dernière mise à jour :** 2026-12-26 (v3, communication ajoutée)
 
 ---
 
@@ -91,8 +91,58 @@ Pas de concurrent direct identifié pour l'instant. Nova GT peut tout de même s
 ---
 
 ## C. Communication (à faire seulement après A et B)
-- Réels / réseaux sociaux :
-- Site web :
+
+### Ligne éditoriale
+- **Ton** : professionnel, chaleureux, discret. Jamais « vendeur de voitures pressé ». On parle de soin, de confiance et de passion.
+- **Fil rouge** : le slogan « Votre véhicule d'exception, entre de bonnes mains. » à la fin de chaque vidéo.
+- **Langue** : français pour commencer (Suisse romande), avec des sous-titres. Allemand et anglais plus tard.
+- **Visuel** : couleurs sobres (noir, blanc, une touche dorée ou bleu nuit), plans propres et lents, mains qui prennent soin de la voiture.
+
+### Réseaux sociaux
+- **Instagram** (prioritaire) : réels et stories, là où se trouve le persona.
+- **LinkedIn** : crédibilité auprès des cadres et des chefs d'entreprise (B2B).
+- **TikTok** (optionnel) : portée et visibilité auprès des passionnés.
+- **Rythme de départ** : 3 réels par semaine, des stories tous les jours.
+
+### 4 piliers de contenu et idées de réels
+
+**1. Le soin (la marque)**
+- « Comment je prépare une voiture avant de la présenter » : détails, nettoyage, papiers.
+- « Ce que je vérifie en premier sur une voiture de luxe d'occasion. »
+- L'histoire de Nova GT, racontée face caméra (l'anecdote, version vraie).
+
+**2. La sécurité (la peur du client)**
+- « Les 5 arnaques les plus courantes quand on vend sa voiture en Suisse. »
+- « Faux acheteur : les signes qui doivent t'alerter. »
+- « Pourquoi ne jamais recevoir un inconnu chez soi pour une vente. »
+
+**3. L'expertise (la crédibilité)**
+- « Combien vaut vraiment ta Porsche ou ta Mercedes AMG en 2027 ? »
+- « Reprise en concession vs vente entre particuliers : la vraie différence de prix. »
+- « Les 3 erreurs qui font perdre des milliers de francs à la vente. »
+
+**4. Les coulisses et la preuve (plus tard)**
+- Une vente accompagnée de A à Z, avec l'accord du client.
+- Témoignages clients.
+- Une remise de clés (le moment émotion).
+
+### Site web (structure, une seule page au départ)
+1. **Accroche** : « Votre véhicule d'exception, entre de bonnes mains. » + bouton « Faire estimer mon véhicule ».
+2. **Le problème** : vendre une voiture de valeur entre particuliers, c'est risqué et épuisant.
+3. **La solution Nova GT** : la promesse et les bénéfices (sécurité, meilleur prix, gain de temps, discrétion).
+4. **Comment ça marche** : 3 ou 4 étapes simples (contact → estimation → mise en relation → vente sécurisée).
+5. **Pourquoi Nova GT** : le soin, la passion, l'histoire du fondateur avec sa photo.
+6. **Tarif** : commission, payée seulement si la vente aboutit.
+7. **FAQ** : les objections (« pourquoi un intermédiaire ? », « jeune entreprise ? »).
+8. **Contact** : formulaire (marque, modèle, année, kilométrage), WhatsApp, téléphone.
+
+**À prévoir** : nom de domaine (novagt.ch si disponible), mentions légales et politique de confidentialité conformes au droit suisse (nLPD).
+
+### Ordre de lancement
+1. Réserver le nom de domaine et le compte Instagram @novagt.
+2. Logo et charte graphique simples.
+3. Site d'une page avec formulaire d'estimation.
+4. Publier les 9 premiers réels (une grille Instagram complète) avant de démarcher.
 
 ---
 
